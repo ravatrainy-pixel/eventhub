@@ -1,0 +1,143 @@
+.about-contact-container {
+  min-height: 70vh;
+  padding: 50px 20px;
+  background: #f8fafc;
+}
+
+.about-contact-card {
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 35px;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.about-contact-card h1 {
+  margin-bottom: 20px;
+  color: #312e81;
+  font-size: 34px;
+}
+
+.about-contact-card h2 {
+  margin-top: 28px;
+  margin-bottom: 14px;
+  color: #1f2937;
+  font-size: 22px;
+}
+
+.about-contact-card p {
+  margin: 12px 0;
+  color: #4b5563;
+  line-height: 1.7;
+}
+
+.about-contact-card ul {
+  padding-left: 22px;
+  color: #4b5563;
+  line-height: 2;
+}
+
+.technology-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.technology-list span {
+  padding: 9px 14px;
+  border-radius: 20px;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-weight: 600;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+}
+
+.contact-form label {
+  margin: 14px 0 7px;
+  color: #1f2937;
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #4f46e5;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.contact-form button {
+  margin-top: 22px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  background: #312e81;
+}
+
+@media (max-width: 600px) {
+  .about-contact-container {
+    padding: 30px 15px;
+  }
+
+  .about-contact-card {
+    padding: 24px;
+  }
+
+  .about-contact-card h1 {
+    font-size: 28px;
+  }
+}
+.contact-details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 25px 0 30px;
+}
+
+.contact-detail-item {
+  padding: 18px;
+  border-radius: 10px;
+  background: #eef2ff;
+}
+
+.contact-detail-item h3 {
+  margin: 0 0 8px;
+  color: #3730a3;
+  font-size: 17px;
+}
+
+.contact-detail-item p {
+  margin: 0;
+  color: #374151;
+}
+
+@media (max-width: 600px) {
+  .contact-details {
+    grid-template-columns: 1fr;
+  }
+}

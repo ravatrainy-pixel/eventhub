@@ -1,0 +1,52 @@
+.add-event-container{
+    width:60%;
+    margin:40px auto;
+}
+
+.add-event-container h1{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.add-event-container form{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.add-event-container input,
+.add-event-container textarea{
+
+    padding:14px;
+
+    font-size:16px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+}
+
+.add-event-container button{
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#4f46e5;
+
+    color:white;
+
+    font-size:17px;
+
+    cursor:pointer;
+
+}
+
+.add-event-container button:hover{
+
+    background:#3730a3;
+
+}
